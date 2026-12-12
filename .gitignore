@@ -6,3 +6,8 @@ uploads/
 test.mp3
 *.tsbuildinfo
 next-env.d.ts
+deploy-next.tar.gz
+deploy/.htaccess
+deploy/transcribe-remote.js
+test.mp3
+bigtest.mp3
