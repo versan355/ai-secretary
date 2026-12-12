@@ -30,6 +30,14 @@ npm run dev
 
 Приложение откроется на http://localhost:3300.
 
+### Публикация на shared-хостинг (LITE.HOST, Passenger)
+
+1. `npm run build` локально, упаковать `.next` без `cache`: `tar -czf deploy-next.tar.gz -C .next --exclude=cache .`
+2. Залить код и архив в каталог домена, на сервере: `npm ci` под нужной версией Node (`lite node use 22`), распаковать архив в `.next/`
+3. Положить `deploy/server.js` в каталог приложения, рядом создать `.htaccess` по образцу их
+   [инструкции](https://lite.host/faq/hosting/ustanovka-express) (`PassengerStartupFile server.js`)
+4. `.env.local` со случайным `SESSION_SECRET`; перезапуск — `touch tmp/restart.txt`
+
 Перед первой транскрипцией укажите ключ OpenAI в разделе «Настройки»
 (хранится локально в вашей базе). Создайте `.env.local` со случайной строкой:
 
