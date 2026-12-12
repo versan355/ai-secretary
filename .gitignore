@@ -1,0 +1,8 @@
+node_modules/
+.next/
+data/
+uploads/
+.env.local
+test.mp3
+*.tsbuildinfo
+next-env.d.ts
